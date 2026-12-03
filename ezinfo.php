@@ -11,6 +11,7 @@ class nxc_imagesInfo
 		return array(
 			'Name'      => 'NXC Images',
 			'Version'   => '1.0',
+			'Official status'   => 'Community Project',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; ' . date( 'Y' ) . ' <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 
